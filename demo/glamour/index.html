@@ -225,7 +225,7 @@
     .f-bottom { max-width: 1140px; margin: 0 auto; border-top: 1px solid rgba(212,175,55,.06); padding-top: 1.5rem; text-align: center; font-size: .72rem; }
   </style>
 </head>
-<body>
+<body data-layout="conversion">
 
 <nav class="nav" id="nav">
   <a href="#" class="nav-logo">Pałac Splendore</a>
@@ -413,5 +413,6 @@
   function lbClick(e){if(e.target===lb)closeLb();}
   document.addEventListener('keydown',e=>{if(!lb.classList.contains('active'))return;if(e.key==='ArrowRight')next();else if(e.key==='ArrowLeft')prev();else if(e.key==='Escape')closeLb();});
 </script>
+<script src="../layout-interactions.js"></script>
 </body>
 </html>

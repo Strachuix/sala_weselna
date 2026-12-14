@@ -203,7 +203,7 @@
     .f-bottom { border-top: 1px solid rgba(255,255,255,.08); padding-top: 1.5rem; text-align: center; font-size: .75rem; }
   </style>
 </head>
-<body>
+<body data-layout="editorial-story">
 
 <nav class="nav" id="nav">
   <a href="#" class="nav-logo">Folwark Pod Lipami</a>
@@ -390,5 +390,6 @@
   function lbClick(e){if(e.target===lb)closeLb();}
   document.addEventListener('keydown',e=>{if(!lb.classList.contains('active'))return;if(e.key==='ArrowRight')next();else if(e.key==='ArrowLeft')prev();else if(e.key==='Escape')closeLb();});
 </script>
+<script src="../layout-interactions.js"></script>
 </body>
 </html>
